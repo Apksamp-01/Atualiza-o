@@ -1,24 +1,35 @@
 {
   "update": true,
-  "version": "build_1.0.17",
+  "version": "build_1.0.18",
   "update_url": "",
   "size_bytes": 0,
   "patches": [
     {
       "from_version": "build_1.0.15",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.15-to-build_1.0.17.patch",
-      "size_bytes": 252909,
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.15-to-build_1.0.18.patch",
+      "size_bytes": 257848,
+      "patch_sha256": "046cb34ea621084416ef7e06af5c722a0551bfba3b73d45015f58cdf37cc8c42",
       "from_sha256": "6c50a1fb77607cec01d8ad17f99e6da7dbe0796cb00db0f264d1bc4b5155f4f0",
-      "target_sha256": "82ffa8e760529f58c67f70206d92fda4fb534b482c60e2abaedb8200acf0f099",
-      "target_size_bytes": 94961029
+      "target_sha256": "10010ee331c49a5f3f4cf03c13c3072de6ca904bb42108352b4a2b1dfd10da2e",
+      "target_size_bytes": 91727473
     },
     {
       "from_version": "build_1.0.16",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.16-to-build_1.0.17.patch",
-      "size_bytes": 247363,
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.16-to-build_1.0.18.patch",
+      "size_bytes": 258420,
+      "patch_sha256": "d0192e9cd66515bf1fd381cfb7af1d4103c5924b69b9fa9904c3a12c74b11171",
       "from_sha256": "73e50852cb6c15b02f531448b01f691ceebd18cd0d4943fd1061d90fb86f913f",
-      "target_sha256": "82ffa8e760529f58c67f70206d92fda4fb534b482c60e2abaedb8200acf0f099",
-      "target_size_bytes": 94961029
+      "target_sha256": "10010ee331c49a5f3f4cf03c13c3072de6ca904bb42108352b4a2b1dfd10da2e",
+      "target_size_bytes": 91727473
+    },
+    {
+      "from_version": "build_1.0.17",
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.17-to-build_1.0.18.patch",
+      "size_bytes": 214353,
+      "patch_sha256": "6f5e2ad91c0c4da32b77bbcd861f84931749021f2b9ab1c08a0884e598e14b3e",
+      "from_sha256": "82ffa8e760529f58c67f70206d92fda4fb534b482c60e2abaedb8200acf0f099",
+      "target_sha256": "10010ee331c49a5f3f4cf03c13c3072de6ca904bb42108352b4a2b1dfd10da2e",
+      "target_size_bytes": 91727473
     }
   ]
 }
