@@ -1,7 +1,8 @@
 {
   "update": true,
-  "version": "build_1.0.19",
-  "update_url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/NorteRoleplay-build_1.0.19-debug.apk",
-  "size_bytes": 94977948,
+  "version": "build_1.0.20",
+  "update_url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/NorteRoleplay-build_1.0.20-debug.apk",
+  "size_bytes": 91753844,
+  "apk_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
   "patches": []
 }
