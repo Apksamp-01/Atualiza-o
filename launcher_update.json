@@ -1,7 +1,44 @@
 {
   "update": true,
-  "version": "build_1.0.18",
-  "update_url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/NorteRoleplay-build_1.0.18-debug.apk",
-  "size_bytes": 91727473,
-  "patches": []
+  "version": "build_1.0.19",
+  "update_url": "",
+  "size_bytes": 0,
+  "patches": [
+    {
+      "from_version": "build_1.0.15",
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.15-to-build_1.0.19.patch",
+      "size_bytes": 360278,
+      "patch_sha256": "fe4d76dc7fe52cffc804d0bc7b5b1047ba4d64ebb2dd0301fc89a1cb7f333d9a",
+      "from_sha256": "6c50a1fb77607cec01d8ad17f99e6da7dbe0796cb00db0f264d1bc4b5155f4f0",
+      "target_sha256": "6057d09d60b0e5dd6d8c3347ff7be38c9d6c24f43a97e9659dbff49af53f56d6",
+      "target_size_bytes": 94977948
+    },
+    {
+      "from_version": "build_1.0.16",
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.16-to-build_1.0.19.patch",
+      "size_bytes": 369894,
+      "patch_sha256": "1e88985722c4b530f2256736cb693a8b8ea26e14b55efe331c3a96e252fd4383",
+      "from_sha256": "73e50852cb6c15b02f531448b01f691ceebd18cd0d4943fd1061d90fb86f913f",
+      "target_sha256": "6057d09d60b0e5dd6d8c3347ff7be38c9d6c24f43a97e9659dbff49af53f56d6",
+      "target_size_bytes": 94977948
+    },
+    {
+      "from_version": "build_1.0.17",
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.17-to-build_1.0.19.patch",
+      "size_bytes": 333428,
+      "patch_sha256": "a0dc6d40fad6148fda0c0bfdf5a7621473c35682ecfcbd9fac4dfc27b6c4d58a",
+      "from_sha256": "82ffa8e760529f58c67f70206d92fda4fb534b482c60e2abaedb8200acf0f099",
+      "target_sha256": "6057d09d60b0e5dd6d8c3347ff7be38c9d6c24f43a97e9659dbff49af53f56d6",
+      "target_size_bytes": 94977948
+    },
+    {
+      "from_version": "build_1.0.18",
+      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.18-to-build_1.0.19.patch",
+      "size_bytes": 319159,
+      "patch_sha256": "cd965600ca7d1fcab7bdb62b0840930a90192de76b8b372cf025364ac5a107c3",
+      "from_sha256": "10010ee331c49a5f3f4cf03c13c3072de6ca904bb42108352b4a2b1dfd10da2e",
+      "target_sha256": "6057d09d60b0e5dd6d8c3347ff7be38c9d6c24f43a97e9659dbff49af53f56d6",
+      "target_size_bytes": 94977948
+    }
+  ]
 }
