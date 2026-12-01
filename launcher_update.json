@@ -4,51 +4,5 @@
   "update_url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/NorteRoleplay-build_1.0.20-debug.apk",
   "size_bytes": 91753844,
   "apk_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-  "patches": [
-    {
-      "from_version": "build_1.0.15",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.15-to-build_1.0.20.patch",
-      "size_bytes": 360208,
-      "patch_sha256": "332d70d153b3c87b1c532ca7fd7a4b367a2ddcf5f2cc56f75298d3ec81d5bb83",
-      "from_sha256": "6c50a1fb77607cec01d8ad17f99e6da7dbe0796cb00db0f264d1bc4b5155f4f0",
-      "target_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-      "target_size_bytes": 91753844
-    },
-    {
-      "from_version": "build_1.0.16",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.16-to-build_1.0.20.patch",
-      "size_bytes": 370451,
-      "patch_sha256": "5504b2df3589afbd0a01e1b398c142bb7e882d59a123d17006c4ce753b44816d",
-      "from_sha256": "73e50852cb6c15b02f531448b01f691ceebd18cd0d4943fd1061d90fb86f913f",
-      "target_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-      "target_size_bytes": 91753844
-    },
-    {
-      "from_version": "build_1.0.17",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.17-to-build_1.0.20.patch",
-      "size_bytes": 341875,
-      "patch_sha256": "c3d0390c9c3084aae71686f6e711d8ce07c3f940aafaca8b9775968607e28009",
-      "from_sha256": "82ffa8e760529f58c67f70206d92fda4fb534b482c60e2abaedb8200acf0f099",
-      "target_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-      "target_size_bytes": 91753844
-    },
-    {
-      "from_version": "build_1.0.18",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.18-to-build_1.0.20.patch",
-      "size_bytes": 341746,
-      "patch_sha256": "1157cf17d1e7829b0398884247daff0d4dcb4d72e7c35a2d6f26ccccf522254b",
-      "from_sha256": "10010ee331c49a5f3f4cf03c13c3072de6ca904bb42108352b4a2b1dfd10da2e",
-      "target_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-      "target_size_bytes": 91753844
-    },
-    {
-      "from_version": "build_1.0.19",
-      "url": "https://raw.githubusercontent.com/Apksamp-01/Atualiza-o/main/deltas/delta-build_1.0.19-to-build_1.0.20.patch",
-      "size_bytes": 118824,
-      "patch_sha256": "41e9947e0896bb0d6eef274b206bd3e5de9bd2877b7bb90a4df24bc09a8f6344",
-      "from_sha256": "6057d09d60b0e5dd6d8c3347ff7be38c9d6c24f43a97e9659dbff49af53f56d6",
-      "target_sha256": "6f8cc84346021573969fc0e312da5ad74dbd0cd531a9a65070ee9dacfd969aea",
-      "target_size_bytes": 91753844
-    }
-  ]
+  "patches": []
 }
